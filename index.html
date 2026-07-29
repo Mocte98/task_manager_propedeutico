@@ -1,21 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
     <title>Document</title>
-</head>
-<body>
-    <h1>Task Manager</h1>
-    <form id="task-form" action="">
+  </head>
+  <body>
+    <div class="main-container">
+      <h1>Task Manager</h1>
+      <form id="task-form" action="">
         <input id="task-input" type="text" />
         <button type="submit">Add</button>
-    </form>
-    <!--Unordered List -->
-    <ul id="task-list">
-        <li>Aprender JS</li>
-    </ul>
-
-    <script src="main.js"></script>
-</body>
+      </form>
+      <!-- Unorder list -->
+      <ul id="task-list">
+         <div class="list-element-container">
+          <li class="list-element">Aprender JS</li>
+          <div class="button-container">
+          <button>Editar</button>
+          <button>Eliminar</button>
+          </div>
+        </div> 
+      </ul>
+    </div>
+  </body>
+  <script src="main.js"></script>
 </html>
